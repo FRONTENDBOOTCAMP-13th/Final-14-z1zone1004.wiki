@@ -1,8 +1,11 @@
-FrontEnd BootCamp 14조의 z1존포텐1004팀의 Wiki에 오신걸 환영합니다.
-## 프로젝트 구성원
-### 무지
-![무지](https://item.kakaocdn.net/do/605e4a2a6d91f3f30d3fc16010e21dd1617ea012db208c18f6e83b1a90a7baa7)
-### 제이지
-![제이지](https://item.kakaocdn.net/do/48dcfce971ba7d1cb927c1da339e5da1f43ad912ad8dd55b04db6a64cddaf76d)
-## 데일리 스크럼
-### 2025.07.07일
+# 팀소개
+
+## 구성원
+| 이도울 | 송채은 | 김태우 | 배동초 |
+|:------:|:------:|:------:|:------:|
+| PM | PL | 발표희망 | 노션장인 |
+|![vEKjgs1hS8yiH0yQgRxU_CE3XysdBLYZE8E3t](https://github.com/user-attachments/assets/0da641df-ca1d-4123-a5bf-bb07454fafc9)|![vEKjgs1hS8yiH0yQgRxU_CE3XysdBLYZE8E3t](https://github.com/user-attachments/assets/0da641df-ca1d-4123-a5bf-bb07454fafc9)|![vEKjgs1hS8yiH0yQgRxU_CE3XysdBLYZE8E3t](https://github.com/user-attachments/assets/0da641df-ca1d-4123-a5bf-bb07454fafc9)|![vEKjgs1hS8yiH0yQgRxU_CE3XysdBLYZE8E3t](https://github.com/user-attachments/assets/0da641df-ca1d-4123-a5bf-bb07454fafc9)|
+
+## 팀목표
+- 서로에게 배움이 되는 프로젝트를 **함께** 진행한다!
+
