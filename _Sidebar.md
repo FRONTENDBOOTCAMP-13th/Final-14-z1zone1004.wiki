@@ -1,5 +1,5 @@
 # 🔥z1존포텐1004
-![지존포텐2 복사](https://github.com/user-attachments/assets/f85e5c62-21e5-4f8d-972f-43bcc9d45b20)
+![위키대문](https://github.com/user-attachments/assets/3a43b4f3-8782-4296-a9b3-d43ec33c5aba)
 # ➡️링크 모음
 - [배포주소](https://www.naver.com)
 - [팀 노션](https://www.notion.so/14-z1-1004-22973873401a80b88e1bca614d28504b)
