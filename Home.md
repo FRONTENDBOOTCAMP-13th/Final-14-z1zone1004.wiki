@@ -1,9 +1,9 @@
-
-![위키비주얼](https://github.com/user-attachments/assets/b9fc62d1-6883-4c35-86b1-addb75c07135)
-[#배포 바로보기](https://poten-game.vercel.app/)
+# [배포 바로보기](https://poten-game.vercel.app/)
 ```bash
 https://poten-game.vercel.app/
 ```
+![위키비주얼](https://github.com/user-attachments/assets/b9fc62d1-6883-4c35-86b1-addb75c07135)
+
 
 # 팀소개
 ## 구성원
