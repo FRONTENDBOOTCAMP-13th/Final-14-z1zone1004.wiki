@@ -1,5 +1,6 @@
 # 팀소개
 
+![위키비주얼](https://github.com/user-attachments/assets/3a2b3daf-ec46-454f-91a7-7a33a816306a)
 
 
 
