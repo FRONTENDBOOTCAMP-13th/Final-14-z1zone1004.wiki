@@ -1,10 +1,14 @@
 # 팀소개
 
+
+
+
+
 ## 구성원
-| 이도울 | 송채은 | 김태우 | 배동초 |
+| 이도울 | 송채은 | 배동초 | 김태우 |
 |:------:|:------:|:------:|:------:|
-| PM | PL | 발표희망 | 노션장인 |
-|![vEKjgs1hS8yiH0yQgRxU_CE3XysdBLYZE8E3t](https://github.com/user-attachments/assets/0da641df-ca1d-4123-a5bf-bb07454fafc9)|![vEKjgs1hS8yiH0yQgRxU_CE3XysdBLYZE8E3t](https://github.com/user-attachments/assets/0da641df-ca1d-4123-a5bf-bb07454fafc9)|![김태우](https://avatars.githubusercontent.com/u/180376076?v=4&s=300)|![vEKjgs1hS8yiH0yQgRxU_CE3XysdBLYZE8E3t](https://github.com/user-attachments/assets/0da641df-ca1d-4123-a5bf-bb07454fafc9)|
+| PM | PL | DR | PR |
+|![doul](https://github.com/user-attachments/assets/2e7f6794-6a23-47b4-ab96-9e3ee49f43fd)|![chaeeun](https://github.com/user-attachments/assets/e826632a-abde-4224-8d25-4f194dfcd798)|![dongcho](https://github.com/user-attachments/assets/7405848f-08c2-4145-8b0b-d33de25e85cb)|![taewoo](https://github.com/user-attachments/assets/0005eaad-8404-4f26-9681-897ee1847948)|
 
 ## 팀목표
 - 서로에게 배움이 되는 프로젝트를 **함께** 진행한다!
