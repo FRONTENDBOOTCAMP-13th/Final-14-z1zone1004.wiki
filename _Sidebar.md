@@ -1,4 +1,4 @@
-# 🔥z1존포텐1004
+# [🔥z1존포텐1004](https://github.com/FRONTENDBOOTCAMP-13th/Final-14-z1zone1004/wiki)
 ![위키대문](https://github.com/user-attachments/assets/3a43b4f3-8782-4296-a9b3-d43ec33c5aba)
 # ➡️링크 모음
 - [배포주소](https://www.naver.com)
