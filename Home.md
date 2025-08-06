@@ -7,12 +7,13 @@ https://poten-game.vercel.app/
 
 # 팀소개
 ## 구성원
-| 이도울 | 송채은 | 배동초 | 김태우 |
+| [이도울](https://github.com/dooollee) | [송채은](https://github.com/chaeeun-nim) | [배동초](https://github.com/sua17) | [김태우](https://github.com/twkimfe) |
 |:------:|:------:|:------:|:------:|
 | PM | PL | DR | PR |
 |![doul](https://github.com/user-attachments/assets/2e7f6794-6a23-47b4-ab96-9e3ee49f43fd)|![chaeeun](https://github.com/user-attachments/assets/e826632a-abde-4224-8d25-4f194dfcd798)|![dongcho](https://github.com/user-attachments/assets/7405848f-08c2-4145-8b0b-d33de25e85cb)|![taewoo](https://github.com/user-attachments/assets/0005eaad-8404-4f26-9681-897ee1847948)|
 |쇼다운코딩|코딩붐버타임|홀리심볼-코딩|여의선 : 코딩 VI|
 |혼자 몰래 코딩하여<br/> 크게 성장한다.|능력을 극대화하여<br/>빠르게 작업한다.|차분히 코딩하고<br/>팀원의 멘탈을 회복시킨다.|끝까지 추적하여<br/>개발 이슈를 해결한다.|
+
 
 ## 팀목표
 ### 포텐게임 프로토타입 제작
