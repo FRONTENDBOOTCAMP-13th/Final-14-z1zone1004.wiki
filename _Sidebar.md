@@ -1,7 +1,7 @@
 # [🔥z1존포텐1004](https://github.com/FRONTENDBOOTCAMP-13th/Final-14-z1zone1004/wiki)
 ![위키대문](https://github.com/user-attachments/assets/3a43b4f3-8782-4296-a9b3-d43ec33c5aba)
 # ➡️링크 모음
-- [배포주소](https://www.naver.com)
+- [배포주소](https://poten-game.vercel.app/)
 - [팀 노션](https://www.notion.so/14-z1-1004-22973873401a80b88e1bca614d28504b)
 - [팀 피그마](https://www.figma.com/design/8TP0tsKHT2BWPThthqh3XZ/Untitled?node-id=0-1&t=ok8jVrVSTswGbBim-1)
 # [📌팀 소개](https://github.com/FRONTENDBOOTCAMP-13th/Final-14-z1zone1004/wiki/%ED%8C%80%EC%86%8C%EA%B0%9C)
