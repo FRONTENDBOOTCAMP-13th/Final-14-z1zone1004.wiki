@@ -1,4 +1,5 @@
 
+<img width="1580" height="500" alt="위키비주얼" src="https://github.com/user-attachments/assets/e05f8712-a00c-476d-9c63-18ce2fbf9f49" />
 
 # 팀소개
 ## 구성원
