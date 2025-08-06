@@ -1,5 +1,6 @@
 
-![위키비주얼](https://github.com/user-attachments/assets/557ae284-8856-4027-9674-1843f25114df)
+![위키비주얼](https://github.com/user-attachments/assets/b9fc62d1-6883-4c35-86b1-addb75c07135)
+
 
 # 팀소개
 ## 구성원
