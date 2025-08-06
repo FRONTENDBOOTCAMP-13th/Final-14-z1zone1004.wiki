@@ -1,5 +1,5 @@
 
-![위키비주얼](https://github.com/user-attachments/assets/3a2b3daf-ec46-454f-91a7-7a33a816306a)
+
 # 팀소개
 ## 구성원
 | 이도울 | 송채은 | 배동초 | 김태우 |
