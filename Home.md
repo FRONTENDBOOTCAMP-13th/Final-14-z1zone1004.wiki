@@ -1,5 +1,5 @@
 
-<img width="1580" height="500" alt="위키비주얼" src="https://github.com/user-attachments/assets/e05f8712-a00c-476d-9c63-18ce2fbf9f49" />
+![위키비주얼](https://github.com/user-attachments/assets/557ae284-8856-4027-9674-1843f25114df)
 
 # 팀소개
 ## 구성원
