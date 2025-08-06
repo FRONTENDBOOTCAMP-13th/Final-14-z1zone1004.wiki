@@ -16,6 +16,16 @@
 - [요구사항정의서](https://www.notion.so/22a73873401a8135bdfef39b075c73cd)
 - [와이어프레임](https://www.figma.com/design/DqF12jCDfvyZ1YGToWXtM2/z1%EC%A1%B4%ED%8F%AC%ED%85%901004-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0-1&p=f&t=lOw2hWX93TeHuH5I-0)
 - [디자인시안](https://www.figma.com/design/8TP0tsKHT2BWPThthqh3XZ/z1%EC%A1%B4%ED%8F%AC%ED%85%901004---final-project?node-id=0-1&p=f&t=oZdOhHgzqInKwlDw-0)
+- 결과예상도
+|시안1|시안2|
+|---------------|---------------|
+|![결과물예상도](https://github.com/user-attachments/assets/df33a192-2f70-4ca0-ad34-3e1ab8bcc760)|![결과물예상도](https://github.com/user-attachments/assets/df33a192-2f70-4ca0-ad34-3e1ab8bcc760)|
+
+
+
+
+
+
 
 ### 성장목표
 - 내가 짠 코드는 반드시 내가 이해하고 넘어간다.
