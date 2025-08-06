@@ -5,8 +5,8 @@
 - [팀 노션](https://www.notion.so/14-z1-1004-22973873401a80b88e1bca614d28504b)
 - [팀 피그마](https://www.figma.com/design/8TP0tsKHT2BWPThthqh3XZ/Untitled?node-id=0-1&t=ok8jVrVSTswGbBim-1)
 # [📌팀 소개](https://github.com/FRONTENDBOOTCAMP-13th/Final-14-z1zone1004/wiki/%ED%8C%80%EC%86%8C%EA%B0%9C)
-- 구성원 소개
-- 담당구분
+- [구성원 소개](https://github.com/FRONTENDBOOTCAMP-13th/Final-14-z1zone1004/wiki/%ED%8C%80%EC%86%8C%EA%B0%9C#%EA%B5%AC%EC%84%B1%EC%9B%90-%EB%B0%8F-%EC%97%AD%ED%95%A0-%EA%B5%AC%EB%B6%84)
+- [담당구분](https://github.com/FRONTENDBOOTCAMP-13th/Final-14-z1zone1004/wiki/%ED%8C%80%EC%86%8C%EA%B0%9C#%EC%97%AD%ED%95%A0%EA%B5%AC%EB%B6%84)
 # [📕프로젝트 개요](https://github.com/FRONTENDBOOTCAMP-13th/Final-14-z1zone1004/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)
 - 프로젝트 소개
 - 기대 기능
