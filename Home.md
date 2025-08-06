@@ -11,7 +11,16 @@
 |![doul](https://github.com/user-attachments/assets/2e7f6794-6a23-47b4-ab96-9e3ee49f43fd)|![chaeeun](https://github.com/user-attachments/assets/e826632a-abde-4224-8d25-4f194dfcd798)|![dongcho](https://github.com/user-attachments/assets/7405848f-08c2-4145-8b0b-d33de25e85cb)|![taewoo](https://github.com/user-attachments/assets/0005eaad-8404-4f26-9681-897ee1847948)|
 
 ## 팀목표
-- 서로에게 배움이 되는 프로젝트를 **함께** 진행한다!
+### 포텐게임 프로토타입 제작
+- 중고 및 새제품 콘솔 게임칩/게임기를 판매하는 사이트를 제작합니다.
+- [요구사항정의서](https://www.notion.so/22a73873401a8135bdfef39b075c73cd)
+- [와이어프레임](https://www.figma.com/design/DqF12jCDfvyZ1YGToWXtM2/z1%EC%A1%B4%ED%8F%AC%ED%85%901004-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0-1&p=f&t=lOw2hWX93TeHuH5I-0)
+- [디자인시안](https://www.figma.com/design/8TP0tsKHT2BWPThthqh3XZ/z1%EC%A1%B4%ED%8F%AC%ED%85%901004---final-project?node-id=0-1&p=f&t=oZdOhHgzqInKwlDw-0)
+
+### 성장목표
+- 내가 짠 코드는 반드시 내가 이해하고 넘어간다.
+- 해결할 수 없는 에러 발생시 팀원과 함께 고민한다.
+- 서로 결과물을 공유하고 피드백을 적극 수용한다.
 
 ### 팀 생활규칙
 - Good Morning Daily Scrum : 매일 아침 9시
