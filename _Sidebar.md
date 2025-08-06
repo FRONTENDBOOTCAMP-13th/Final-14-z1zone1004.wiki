@@ -8,10 +8,9 @@
 - [구성원 소개](https://github.com/FRONTENDBOOTCAMP-13th/Final-14-z1zone1004/wiki/%ED%8C%80%EC%86%8C%EA%B0%9C#%EA%B5%AC%EC%84%B1%EC%9B%90-%EB%B0%8F-%EC%97%AD%ED%95%A0-%EA%B5%AC%EB%B6%84)
 - [담당구분](https://github.com/FRONTENDBOOTCAMP-13th/Final-14-z1zone1004/wiki/%ED%8C%80%EC%86%8C%EA%B0%9C#%EC%97%AD%ED%95%A0%EA%B5%AC%EB%B6%84)
 # [📕프로젝트 개요](https://github.com/FRONTENDBOOTCAMP-13th/Final-14-z1zone1004/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)
-- 프로젝트 소개
-- 기대 기능
-- 트러블 슈팅
-- 결과
+- [프로젝트 소개](https://github.com/FRONTENDBOOTCAMP-13th/Final-14-z1zone1004/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%86%8C%EA%B0%9C)
+- [주요기능](https://github.com/FRONTENDBOOTCAMP-13th/Final-14-z1zone1004/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94#%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5)
+- [결과](https://github.com/FRONTENDBOOTCAMP-13th/Final-14-z1zone1004/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94#%EC%A0%9C%EC%9E%91%EC%99%84%EB%A3%8C%EA%B8%B0%EB%8A%A5)
 # [⚙️개발환경](https://github.com/FRONTENDBOOTCAMP-13th/Final-14-z1zone1004/wiki/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
 - [공통 개발 환경](https://github.com/FRONTENDBOOTCAMP-13th/Final-14-z1zone1004/wiki/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD#%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
 - [코드 컨벤션](https://github.com/FRONTENDBOOTCAMP-13th/Final-14-z1zone1004/wiki/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD#%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
