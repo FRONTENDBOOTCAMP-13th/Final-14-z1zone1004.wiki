@@ -9,6 +9,8 @@
 |:------:|:------:|:------:|:------:|
 | PM | PL | DR | PR |
 |![doul](https://github.com/user-attachments/assets/2e7f6794-6a23-47b4-ab96-9e3ee49f43fd)|![chaeeun](https://github.com/user-attachments/assets/e826632a-abde-4224-8d25-4f194dfcd798)|![dongcho](https://github.com/user-attachments/assets/7405848f-08c2-4145-8b0b-d33de25e85cb)|![taewoo](https://github.com/user-attachments/assets/0005eaad-8404-4f26-9681-897ee1847948)|
+|쇼다운코딩|코딩붐버타임|문서담당|발표 및 커뮤니케이션|
+|혼자 몰래 코딩하여 크게 성장한다.|능력을 극대화하여 빠르게 작업한다.|문서담당|발표 및 커뮤니케이션|
 
 ## 팀목표
 ### 포텐게임 프로토타입 제작
@@ -17,15 +19,11 @@
 - [와이어프레임](https://www.figma.com/design/DqF12jCDfvyZ1YGToWXtM2/z1%EC%A1%B4%ED%8F%AC%ED%85%901004-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0-1&p=f&t=lOw2hWX93TeHuH5I-0)
 - [디자인시안](https://www.figma.com/design/8TP0tsKHT2BWPThthqh3XZ/z1%EC%A1%B4%ED%8F%AC%ED%85%901004---final-project?node-id=0-1&p=f&t=oZdOhHgzqInKwlDw-0)
 - 결과예상도
+  - 그 외 시안은 디자인시안을 참고해주세요
+
 |시안1|시안2|
 |---------------|---------------|
-|![결과물예상도](https://github.com/user-attachments/assets/df33a192-2f70-4ca0-ad34-3e1ab8bcc760)|![결과물예상도](https://github.com/user-attachments/assets/df33a192-2f70-4ca0-ad34-3e1ab8bcc760)|
-
-
-
-
-
-
+|![결과물예상도](https://github.com/user-attachments/assets/0d063b0c-f12a-4291-ab8b-677e2533c02d)|![결과물예상도2](https://github.com/user-attachments/assets/e6ef08b2-b47c-48df-8eaa-69aa7153d156)|
 
 ### 성장목표
 - 내가 짠 코드는 반드시 내가 이해하고 넘어간다.
