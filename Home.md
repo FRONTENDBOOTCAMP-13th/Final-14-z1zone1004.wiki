@@ -9,8 +9,8 @@
 |:------:|:------:|:------:|:------:|
 | PM | PL | DR | PR |
 |![doul](https://github.com/user-attachments/assets/2e7f6794-6a23-47b4-ab96-9e3ee49f43fd)|![chaeeun](https://github.com/user-attachments/assets/e826632a-abde-4224-8d25-4f194dfcd798)|![dongcho](https://github.com/user-attachments/assets/7405848f-08c2-4145-8b0b-d33de25e85cb)|![taewoo](https://github.com/user-attachments/assets/0005eaad-8404-4f26-9681-897ee1847948)|
-|쇼다운코딩|코딩붐버타임|문서담당|발표 및 커뮤니케이션|
-|혼자 몰래 코딩하여 크게 성장한다.|능력을 극대화하여 빠르게 작업한다.|문서담당|발표 및 커뮤니케이션|
+|쇼다운코딩|코딩붐버타임|홀리심볼-코딩|발표 및 커뮤니케이션|
+|혼자 몰래 코딩하여<br/> 크게 성장한다.|능력을 극대화하여<br/>빠르게 작업한다.|차분히 코딩하고<br/>팀원의 멘탈을 회복시킨다.|발표 및 커뮤니케이션|
 
 ## 팀목표
 ### 포텐게임 프로토타입 제작
